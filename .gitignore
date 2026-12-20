@@ -1,0 +1,14 @@
+build/
+*.o
+*.d
+*.exe
+*.out
+core
+core.*
+*.swp
+*~
+.vscode/
+.idea/
+data/inventory.txt
+data/report.txt
+test_tmp_*.txt
